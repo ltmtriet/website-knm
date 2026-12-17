@@ -13,7 +13,7 @@ const MEMBERS = [
     id: "nam", name: "Điền Nhật Nam", mssv: "26127297", email: "dnnam2602@clc.fitus.edu.vn",
     role: "Trưởng nhóm", leader: true,
     tasks: ["Điều phối nhóm, chủ trì họp, nộp sản phẩm", "Chủ thư mục Google Drive", "Dựng khung và tổng hợp cuốn báo cáo", "Đóng vai lão Nam"],
-    bio: "" // TODO: vài câu giới thiệu bản thân
+    bio: ""
   },
   {
     id: "tai", name: "Nguyễn Chí Tài", mssv: "26127396", email: "nctai2616@clc.fitus.edu.vn",
@@ -128,8 +128,7 @@ function renderMemberDetail(id) {
         </table>
         <h3>Phụ trách trong đồ án</h3>
         <ul>${m.tasks.map((t) => `<li>${t}</li>`).join("")}</ul>
-        <h3>Giới thiệu</h3>
-        <p>${m.bio || '<span class="muted">Chưa có phần giới thiệu.</span>'}</p>
+        ${m.bio ? `<h3>Giới thiệu</h3><p>${m.bio}</p>` : ""}
       </div>
       ${badgeHTML(m)}
     </div>`;
