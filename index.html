@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nhóm 5 – Chiếc đồng hồ ngược</title>
+  <meta name="description" content="Website Nhóm 5, đồ án Kỹ năng mềm 2026–2027, đề tài Real Value of Life.">
+  <meta name="theme-color" content="#0F1930">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23E9B13B' stroke='%2314213D' stroke-width='3'/%3E%3Cpath d='M16 16 9.9 10.9' stroke='%23D6453D' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Big+Shoulders+Display:wght@800&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-view">Bỏ qua menu</a>
+
+  <!-- ===== THANH ĐIỀU HƯỚNG ===== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#trang-chu" class="brand">
+        <span class="logo" aria-hidden="true"><span class="hand"></span></span>
+        <span>Nhóm 5</span>
+      </a>
+      <button class="nav-toggle" aria-label="Mở menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="nav-links">
+        <a href="#de-tai">Đề tài</a>
+        <a href="#thanh-vien">Thành viên</a>
+        <a href="#san-pham">Sản phẩm</a>
+        <a href="#hoat-dong">Hoạt động nhóm</a>
+        <a href="#nhan-dien">Logo &amp; thẻ đeo</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== TRANG CHÍNH ===== -->
+  <main id="main-view">
+
+    <!-- Trang chủ -->
+    <section id="trang-chu" class="hero">
+      <div class="container hero-inner">
+        <div>
+          <p class="eyebrow">Nhóm 5 · Kỹ năng mềm 2026–2027 · FIT HCMUS</p>
+          <h1>Chiếc đồng hồ<br><span class="flip">ngược</span></h1>
+          <p class="tagline">Có những thứ mất đi rồi thì không thể mua lại bằng tiền.</p>
+          <div class="hero-actions">
+            <a href="#san-pham" class="btn">Xem phim</a>
+            <a href="#thanh-vien" class="text-link">Gặp nhóm</a>
+          </div>
+        </div>
+        <div class="clock">
+          <div class="clock-card" role="timer" aria-label="Đồng hồ đếm ngược">
+            <!-- Mặt số đánh ngược: vị trí 3 giờ là số 9, vị trí 9 giờ là số 3 -->
+            <div class="dial-numbers" aria-hidden="true"><span>12</span><span>9</span><span>6</span><span>3</span></div>
+            <div class="hands" aria-hidden="true"><i class="hand-h"></i><i class="hand-m"></i><i class="hand-s"></i></div>
+            <div class="clock-window">
+              <p class="clock-label">Thời gian còn lại bên bố</p>
+              <p class="clock-digits" id="countdown">18:05:45:12</p>
+              <p class="clock-units"><span>ngày</span><span>giờ</span><span>phút</span><span>giây</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Đề tài -->
+    <section id="de-tai" class="section">
+      <div class="container">
+        <h2>Đề tài: Real Value of Life</h2>
+        <div class="synopsis">
+          <p class="lead">
+            <!-- TODO: viết lại đoạn tóm tắt theo ý nhóm -->
+            Trí, một quản lý dự án mải chạy theo công việc, được lão thợ đồng hồ cho mượn một chiếc đồng hồ
+            không đo giờ mà đếm ngược quãng thời gian anh còn được ở bên bố. Khi con số rơi về những giây cuối,
+            anh phải chọn giữa chiếc ghế Giám đốc và việc trở về.
+          </p>
+          <ul class="chips">
+            <li>Phim ngắn tâm lý – gia đình</li>
+            <li>Khoảng 7–10 phút</li>
+            <li>Tiếng Việt</li>
+          </ul>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- Thành viên -->
+    <section id="thanh-vien" class="section">
+      <div class="container">
+        <h2>Thành viên</h2>
+        <div class="roster">
+          <!-- Tạm ẩn ảnh nhóm: có ảnh thì bỏ comment khối này, CSS đã sẵn
+          <figure class="group-photo">
+            <img src="images/nhom.jpg" alt="Ảnh cả nhóm 5" onerror="this.parentElement.classList.add('empty')">
+            <figcaption>Ảnh nhóm (đặt file vào images/nhom.jpg)</figcaption>
+          </figure>
+          -->
+          <div class="member-grid" id="member-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sản phẩm -->
+    <section id="san-pham" class="section">
+      <div class="container">
+        <h2>Sản phẩm</h2>
+        <div class="product-grid">
+          <div>
+            <h3>Phim</h3>
+            <div class="video-box" id="video-box">
+              <p>Video sẽ cập nhật sau khi dựng xong</p>
+            </div>
+          </div>
+          <div>
+            <h3>Poster</h3>
+            <figure class="poster-box">
+              <img src="images/poster.png" alt="Poster phim Chiếc đồng hồ ngược" onerror="this.parentElement.classList.add('empty')">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hoạt động nhóm -->
+    <section id="hoat-dong" class="section">
+      <div class="container activity">
+        <div class="activity-head">
+          <h2>Hoạt động nhóm</h2>
+          <p class="lead">Hợp đồng nhóm (vai trò, quy tắc, thưởng phạt) và kế hoạch thực hiện đồ án mà cả nhóm đã thống nhất.</p>
+        </div>
+
+        <div class="panels">
+          <a class="panel panel-link" href="#/hop-dong"><span>Hợp đồng và quy tắc làm việc nhóm</span></a>
+          <a class="panel panel-link" href="#/ke-hoach"><span>Kế hoạch thực hiện đồ án</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Logo & thẻ đeo -->
+    <section id="nhan-dien" class="section">
+      <div class="container">
+        <h2>Logo &amp; thẻ đeo</h2>
+        <div class="identity-grid">
+          <div class="logo-tile">
+            <span class="logo logo-xl" aria-hidden="true"><span class="hand"></span></span>
+            <div>
+              <p class="logo-name">NHÓM 5</p>
+              <p class="logo-note">Mặt đồng hồ vàng, kim chỉ ngược: thời gian là thứ cần trân trọng.</p>
+            </div>
+          </div>
+          <div class="badge-tile" id="badge-sample"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== TRANG CHI TIẾT THÀNH VIÊN (JS bật/tắt) ===== -->
+  <main id="member-view" class="section" hidden>
+    <div class="container" id="member-detail"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Nhóm 5 · Đồ án Kỹ năng mềm 2026–2027 · Khoa CNTT, ĐH Khoa học Tự nhiên – ĐHQG-HCM</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="docs.js"></script>
+</body>
+</html>
